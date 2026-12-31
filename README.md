@@ -7,3 +7,4 @@
 - [实验四：全连接神经网络实现 MNIST 手写数字识别](./exp4/)
 - [实验五：基于LeNet-5的手写数字识别](./exp5/)
 - [实验六：基于Inception-v3的Fashion-MNIST 迁移学习](./exp6/)
+- [实验七：ResNet 残差网络实验报告](./exp7/)
